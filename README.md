@@ -1,6 +1,6 @@
 ## Card de Lutador - Anderson Silva
 
-Este projeto é um cartão de lutador para Anderson Silva, um dos maiores nomes do MMA, desenvolvido utilizando HTML e CSS. O objetivo é criar um cartão visualmente atraente e informativo, exibindo dados relevantes sobre o lutador.
+Este projeto é um cartão de lutador para Anderson Silva, um dos maiores nomes do MMA, desenvolvido utilizando HTML e CSS. O objetivo é criar um cartão informativo, exibindo dados relevantes sobre o lutador.
 
 ## Desktop
 ![imagem desktop](src/img/CardUFCDesktop.png)
